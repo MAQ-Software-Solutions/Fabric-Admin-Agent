@@ -13,7 +13,7 @@ The workload relies on Fabric pipelines, eventstreams, and eventhouses. The tabl
 | FabricAdminAgent_LoadCapacityMetricsData | Pipeline | ~7,500.0 |
 | Eventstream-capacity-Source | Eventstream | ~2,800,000.0 |
 | FabricAdminAgentLogs | Eventhouse | ~10,300,000.0 |
-| FabricAdminAgent_GenerateAIInsightsPipeline | Pipeline | 4,200.0 |
+| FabricAdminAgent_GenerateAIInsightsPipeline | Pipeline | ~4,200.0 |
 | **Total Estimated CU Usage** | | **~13,117,700.0** |
 
 **Capacity Impact:** 
