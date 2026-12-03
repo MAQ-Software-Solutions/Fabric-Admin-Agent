@@ -32,6 +32,7 @@ All Fabric artifacts below are deployed into the same Fabric workspace as the Fa
 | fabricadminagent-pbi-semantic-refresh | Connection | Used by the Fabric pipeline to execute semantic model refresh operations, keeping the Monitoring Agent report current |
 | fabricadminagent-kql-connection | Connection | Connects the semantic model to the `FabricAdminAgentLogs` KQL database for real-time reporting/visualization |
 | fabricadminagent-lakehouse-sql-endpoint | Connection | Connects the semantic model to the Lakehouse SQL Endpoint, providing access to historical and intermediate analytics data |
+| fabricadminagent-sql-endpoint-refresh | Connection | Used by the Fabric pipeline to execute refresh sql analytics endpoint of the lakehouse |
 
 ## Notebook Execution Order (Batch Insights)
 

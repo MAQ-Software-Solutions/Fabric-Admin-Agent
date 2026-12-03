@@ -40,6 +40,7 @@ Before deploying the Function App, gather the Fabric artifact details produced i
 - **Semantic Model** — for capacity monitoring reports
 - **PBI Connection** — Web v2 Power BI service connection
 - **PowerBIDataset Connection** — Power BI Semantic Model connection
+- **SQL Analytics Endpoint Refresh Connection** — Web v2 connection
 - **KQL Connection** — Azure Data Explorer (Kusto) connection
 - **KQL Database** — `FabricAdminAgentLogs` database that stores capacity events and utilization data
 - **SQL Connection** — SQL Server connection

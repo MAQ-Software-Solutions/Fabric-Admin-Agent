@@ -64,6 +64,18 @@ Used by the semantic model to access the lakehouse SQL endpoint and execute quer
 
 **13.** Save the connection configuration.
 
+### 15.5 Configure the SQL Analytics Endpoint Refresh Connection
+
+Used to refresh the sql analytics endpoint of the lakehouse to ensure up to date data.
+
+**14.** Locate the **Web v2 connection** (`fabricadminagent-sql-endpoint-refresh_<identifier>`).
+
+![SQL endpoint refresh connection configuration](../assets/images/setup/sql_endpoint_refresh.png)
+
+**15.** Edit the connection credentials and configure the same authentication method used for the PBI Service Connection.
+
+**16.** Save the connection configuration.
+
 ---
 
 ## Authentication Method Requirements
@@ -76,7 +88,7 @@ If using OAuth2:
 - Sign in using a **Fabric Administrator** account (recommended).
 - The account must have permission to access the Power BI Admin APIs used by the workload.
 
-**PBI Semantic Model Refresh Connection / Azure Data Explorer (Kusto) Connection / SQL Server Connection**
+**PBI Semantic Model Refresh Connection / Azure Data Explorer (Kusto) Connection / SQL Server Connection / Web v2 SQL Analytics Endpoint Refresh Connection**
 - Access to the Fabric workspace.
 - Access to the semantic model.
 - Contributor (or higher) permissions on the workspace are recommended.
